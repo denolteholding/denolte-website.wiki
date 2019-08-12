@@ -1,1 +1,1 @@
-(C) 2019 Dennis Nolte
+&copy; 2019 Dennis Nolte
